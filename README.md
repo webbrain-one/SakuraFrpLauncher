@@ -1,7 +1,9 @@
+
+
 # SakuraFrpLauncher（非官方启动器）
 
 #### 介绍
-sakura frp客户端启动器，负责管理本地frpc进程
+Sakura FRP 客户端启动器，负责管理本地 frpc 进程（当前版本：v1.2.0）
 
 #### 开发环境
 - VS2013（可选）
